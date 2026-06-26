@@ -1,0 +1,235 @@
+/* =====================================================
+   services.css — Vivek Kumar Portfolio | Services Page
+   Place in: public/css/services.css
+   ===================================================== */
+
+.sv-wrap {
+    background: #080808;
+    min-height: 100vh;
+    color: #e8e0cc;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ─── HEADER ─── */
+.sv-header {
+    padding: 48px 48px 0;
+    border-bottom: 0.5px solid rgba(212,175,55,0.1);
+}
+
+.sv-header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.03em;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+.gold {
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ey {
+    font-size: 11px;
+    color: #d4af37;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.section {
+    padding: 48px 48px 64px;
+}
+
+/* ─── SERVICES GRID ─── */
+.sv-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 56px;
+}
+
+/* ─── SERVICE CARD ─── */
+.sv-card {
+    position: relative;
+    background: #111;
+    border: 0.5px solid rgba(212,175,55,0.1);
+    border-radius: 14px;
+    padding: 26px 22px;
+    overflow: hidden;
+    transition: border-color 0.25s, transform 0.25s;
+}
+
+.sv-card:hover {
+    border-color: rgba(212,175,55,0.35);
+    transform: translateY(-4px);
+}
+
+/* subtle radial glow top-right on hover */
+.sv-glow {
+    position: absolute;
+    top: -48px;
+    right: -48px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(212,175,55,0.06) 0%, transparent 70%);
+    transition: opacity 0.3s;
+    pointer-events: none;
+}
+
+.sv-card:hover .sv-glow {
+    opacity: 1.5;
+}
+
+.sv-ic {
+    font-size: 36px;
+    margin-bottom: 16px;
+    line-height: 1;
+}
+
+.sv-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    transition: color 0.2s;
+}
+
+.sv-card:hover .sv-title { color: #d4af37; }
+
+.sv-desc {
+    font-size: 12px;
+    color: rgba(232,224,204,0.38);
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.sv-price {
+    font-size: 18px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 16px;
+}
+
+.sv-btn {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #d4af37;
+    text-decoration: none;
+    border-bottom: 0.5px solid rgba(212,175,55,0.3);
+    padding-bottom: 1px;
+    transition: border-color 0.2s, letter-spacing 0.2s;
+}
+
+.sv-btn:hover {
+    border-color: #d4af37;
+    letter-spacing: 0.03em;
+    color: #f5d76e;
+}
+
+/* ─── PROCESS SECTION ─── */
+.process-wrap {
+    margin-top: 8px;
+}
+
+.process-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    font-size: 22px;
+    font-weight: 800;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 28px;
+}
+
+.ph-line {
+    flex: 1;
+    max-width: 80px;
+    height: 0.5px;
+    background: rgba(212,175,55,0.2);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.process-card {
+    position: relative;
+    background: #111;
+    border: 0.5px solid rgba(212,175,55,0.08);
+    border-radius: 12px;
+    padding: 20px 18px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+}
+
+.process-card:hover { border-color: rgba(212,175,55,0.25); }
+
+.process-bg-n {
+    position: absolute;
+    top: 6px;
+    right: 10px;
+    font-size: 52px;
+    font-weight: 900;
+    color: rgba(212,175,55,0.04);
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+}
+
+.process-n {
+    display: block;
+    font-size: 26px;
+    font-weight: 900;
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+
+.process-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 6px;
+}
+
+.process-desc {
+    font-size: 11px;
+    color: rgba(232,224,204,0.35);
+    line-height: 1.6;
+}
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 1024px) {
+    .sv-grid { grid-template-columns: repeat(2, 1fr); }
+    .process-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+    .sv-header { padding: 32px 24px 0; }
+    .section { padding: 36px 24px 48px; }
+}
+
+@media (max-width: 640px) {
+    .sv-header { padding: 24px 18px 0; }
+    .sv-header h1 { font-size: 30px; }
+    .section { padding: 28px 18px 40px; }
+    .sv-grid { grid-template-columns: 1fr; }
+    .process-grid { grid-template-columns: 1fr; }
+    .process-heading { font-size: 18px; }
+}

@@ -1,0 +1,164 @@
+/* =====================================================
+   admin.css — Vivek Kumar Portfolio | Admin Panel
+   Place in: public/css/admin.css
+   ===================================================== */
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:#060606;color:#e8e0cc;font-family:'Segoe UI',sans-serif;font-size:14px}
+
+/* ─── LAYOUT ─── */
+.adm-wrap{display:flex;min-height:100vh}
+
+/* ─── SIDEBAR ─── */
+.sidebar{
+  width:220px;flex-shrink:0;
+  background:#0d0d0d;
+  border-right:0.5px solid rgba(212,175,55,0.1);
+  display:flex;flex-direction:column;
+  position:sticky;top:0;height:100vh;overflow-y:auto;
+}
+
+.sb-logo{padding:20px 16px 16px;border-bottom:0.5px solid rgba(212,175,55,0.08)}
+.sb-logo-text{font-size:16px;font-weight:900;background:linear-gradient(90deg,#d4af37,#f5d76e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block}
+.sb-logo-sub{font-size:10px;color:rgba(232,224,204,0.28);letter-spacing:0.1em;text-transform:uppercase;margin-top:2px}
+
+.sb-nav{flex:1;padding:12px 10px}
+.sb-group-label{font-size:9px;text-transform:uppercase;letter-spacing:0.12em;color:rgba(232,224,204,0.25);padding:4px 8px;margin-bottom:4px}
+.sb-link{
+  display:flex;align-items:center;gap:9px;
+  padding:9px 10px;border-radius:7px;
+  font-size:13px;color:rgba(232,224,204,0.45);
+  text-decoration:none;cursor:pointer;
+  background:none;border:none;width:100%;text-align:left;
+  transition:all 0.15s;
+}
+.sb-link:hover{color:#e8e0cc;background:rgba(212,175,55,0.06)}
+.sb-link.active{color:#d4af37;background:rgba(212,175,55,0.1);font-weight:600}
+.sb-ic{font-size:15px;width:20px;text-align:center;flex-shrink:0}
+.sb-badge{margin-left:auto;background:#d4af37;color:#080808;font-size:10px;font-weight:700;padding:1px 7px;border-radius:99px}
+.sb-divider{height:0.5px;background:rgba(212,175,55,0.07);margin:12px 0}
+.sb-logout{color:rgba(239,68,68,0.6)!important}
+.sb-logout:hover{color:#f87171!important;background:rgba(239,68,68,0.06)!important}
+
+.sb-user{
+  padding:14px 14px 16px;
+  border-top:0.5px solid rgba(212,175,55,0.08);
+  display:flex;align-items:center;gap:10px;
+}
+.sb-av{width:32px;height:32px;border-radius:50%;background:rgba(212,175,55,0.15);border:1px solid rgba(212,175,55,0.3);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#d4af37;flex-shrink:0}
+.sb-uname{font-size:12px;font-weight:600;color:#fff}
+.sb-urole{font-size:10px;color:rgba(232,224,204,0.3)}
+
+/* ─── MAIN AREA ─── */
+.adm-main{flex:1;display:flex;flex-direction:column;min-width:0}
+
+.adm-topbar{
+  display:flex;align-items:center;gap:14px;
+  padding:14px 28px;
+  background:#0d0d0d;
+  border-bottom:0.5px solid rgba(212,175,55,0.08);
+  position:sticky;top:0;z-index:10;
+}
+.mob-toggle{display:none;background:none;border:none;color:#e8e0cc;font-size:18px;cursor:pointer;padding:4px}
+.adm-page-title{font-size:15px;font-weight:700;color:#fff;flex:1}
+.adm-date{font-size:12px;color:rgba(232,224,204,0.3)}
+
+.adm-content{padding:24px 28px;flex:1}
+
+/* ─── FLASH ─── */
+.flash{padding:11px 16px;border-radius:8px;margin:12px 28px 0;font-size:13px}
+.flash-ok{background:rgba(34,197,94,0.07);border:0.5px solid rgba(34,197,94,0.2);color:#22c55e}
+.flash-err{background:rgba(239,68,68,0.07);border:0.5px solid rgba(239,68,68,0.2);color:#f87171}
+
+/* ─── STATS GRID ─── */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
+.stat-card{background:#111;border:0.5px solid rgba(212,175,55,0.1);border-radius:12px;padding:20px;text-align:center;transition:border-color 0.2s}
+.stat-card:hover{border-color:rgba(212,175,55,0.3)}
+.stat-card-gold{border-color:rgba(212,175,55,0.25)}
+.stat-ic{font-size:26px;margin-bottom:8px}
+.stat-num{font-size:28px;font-weight:900;background:linear-gradient(90deg,#d4af37,#f5d76e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-label{font-size:11px;color:rgba(232,224,204,0.35);text-transform:uppercase;letter-spacing:0.08em;margin-top:3px}
+
+/* ─── QUICK ACTIONS ─── */
+.qa-grid{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.qa-btn{background:rgba(212,175,55,0.07);border:0.5px solid rgba(212,175,55,0.18);color:#d4af37;font-size:12px;font-weight:600;padding:9px 16px;border-radius:7px;text-decoration:none;transition:all 0.2s}
+.qa-btn:hover{background:rgba(212,175,55,0.14);border-color:#d4af37;color:#f5d76e}
+
+/* ─── SECTION TITLE ─── */
+.adm-section-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#d4af37;margin-bottom:14px}
+
+/* ─── TOOLBAR ─── */
+.adm-toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;flex-wrap:wrap;gap:10px}
+
+/* ─── TABLE ─── */
+.adm-table-wrap{background:#111;border:0.5px solid rgba(212,175,55,0.1);border-radius:12px;overflow:hidden}
+.adm-table{width:100%;border-collapse:collapse}
+.adm-table thead tr{background:rgba(212,175,55,0.05);border-bottom:0.5px solid rgba(212,175,55,0.1)}
+.adm-table th{padding:11px 16px;text-align:left;font-size:10px;text-transform:uppercase;letter-spacing:0.1em;color:rgba(232,224,204,0.38);font-weight:600}
+.adm-table td{padding:13px 16px;border-bottom:0.5px solid rgba(255,255,255,0.03);font-size:13px;color:rgba(232,224,204,0.6)}
+.adm-table tr:last-child td{border-bottom:none}
+.adm-table tr:hover td{background:rgba(212,175,55,0.02)}
+.tr-unread td{background:rgba(212,175,55,0.03)}
+.td-empty{text-align:center;padding:32px;color:rgba(232,224,204,0.28);font-size:13px}
+
+/* ─── BADGES ─── */
+.badge{font-size:10px;font-weight:600;padding:3px 9px;border-radius:4px}
+.badge-gold{background:rgba(212,175,55,0.12);color:#d4af37;border:0.5px solid rgba(212,175,55,0.25)}
+.badge-grey{background:rgba(255,255,255,0.04);color:rgba(232,224,204,0.4);border:0.5px solid rgba(255,255,255,0.08)}
+
+/* ─── ACTION BUTTONS ─── */
+.act-btns{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.act-edit{font-size:11px;color:rgba(212,175,55,0.7);background:rgba(212,175,55,0.07);border:0.5px solid rgba(212,175,55,0.15);padding:4px 10px;border-radius:5px;text-decoration:none;cursor:pointer;transition:all 0.2s}
+.act-edit:hover{color:#d4af37;border-color:rgba(212,175,55,0.4)}
+.act-del{font-size:11px;color:rgba(239,68,68,0.6);background:rgba(239,68,68,0.06);border:0.5px solid rgba(239,68,68,0.15);padding:4px 10px;border-radius:5px;cursor:pointer;transition:all 0.2s}
+.act-del:hover{color:#f87171;border-color:rgba(239,68,68,0.4)}
+
+/* ─── MESSAGES ─── */
+.msg-list{display:flex;flex-direction:column;gap:10px}
+.msg-card{background:#111;border:0.5px solid rgba(212,175,55,0.08);border-radius:12px;padding:18px 20px;transition:border-color 0.2s}
+.msg-card:hover{border-color:rgba(212,175,55,0.22)}
+.msg-unread{border-color:rgba(212,175,55,0.22);background:rgba(212,175,55,0.03)}
+.msg-top{display:flex;align-items:flex-start;gap:12px;margin-bottom:10px}
+.msg-avatar{width:36px;height:36px;border-radius:50%;background:rgba(212,175,55,0.1);border:1px solid rgba(212,175,55,0.2);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#d4af37;flex-shrink:0}
+.msg-meta{flex:1;min-width:0}
+.msg-name{font-size:13px;font-weight:600;color:#fff}
+.msg-email{font-size:11px;color:rgba(232,224,204,0.35);margin-top:2px}
+.msg-actions{display:flex;gap:6px;flex-shrink:0;flex-wrap:wrap}
+.msg-subject{font-size:13px;font-weight:600;color:#e8e0cc;margin-bottom:6px}
+.msg-body{font-size:13px;color:rgba(232,224,204,0.45);line-height:1.7}
+
+/* ─── FORM ─── */
+.adm-form-wrap{max-width:760px}
+.form-row-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fgroup{margin-bottom:16px}
+.flabel{display:block;font-size:10px;text-transform:uppercase;letter-spacing:0.1em;color:rgba(232,224,204,0.32);margin-bottom:7px}
+.finput{width:100%;background:rgba(255,255,255,0.03);border:0.5px solid rgba(212,175,55,0.12);border-radius:8px;padding:11px 14px;color:#e8e0cc;font-size:13px;font-family:'Segoe UI',sans-serif;outline:none;transition:border-color 0.2s}
+.finput:focus{border-color:rgba(212,175,55,0.4);background:rgba(212,175,55,0.02)}
+.finput::placeholder{color:rgba(232,224,204,0.18)}
+.fselect{cursor:pointer;color:rgba(232,224,204,0.7)}
+.fselect option{background:#111;color:#e8e0cc}
+.ftextarea{resize:vertical;line-height:1.65}
+.fcheck{display:flex;align-items:center;gap:10px;cursor:pointer;font-size:13px;color:rgba(232,224,204,0.55)}
+.fcheck input{width:15px;height:15px;accent-color:#d4af37;cursor:pointer}
+.form-actions{display:flex;gap:12px;margin-top:24px;padding-top:20px;border-top:0.5px solid rgba(212,175,55,0.08)}
+
+/* ─── BUTTONS ─── */
+.adm-btn-gold{display:inline-block;background:linear-gradient(90deg,#d4af37,#f5d76e);color:#080808;font-size:13px;font-weight:700;padding:9px 20px;border-radius:7px;border:none;cursor:pointer;text-decoration:none;transition:opacity 0.2s}
+.adm-btn-gold:hover{opacity:0.88;color:#080808}
+.adm-btn-out{display:inline-block;background:transparent;color:rgba(232,224,204,0.5);font-size:13px;padding:9px 20px;border-radius:7px;border:0.5px solid rgba(255,255,255,0.1);text-decoration:none;transition:all 0.2s;cursor:pointer}
+.adm-btn-out:hover{border-color:rgba(212,175,55,0.3);color:#d4af37}
+
+/* ═══ RESPONSIVE ═══ */
+@media(max-width:900px){
+  .sidebar{position:fixed;left:-220px;top:0;height:100%;z-index:100;transition:left 0.25s}
+  .sidebar.open{left:0;box-shadow:0 0 40px rgba(0,0,0,0.7)}
+  .mob-toggle{display:block}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .adm-content{padding:18px 16px}
+  .adm-topbar{padding:12px 16px}
+}
+@media(max-width:560px){
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .form-row-2{grid-template-columns:1fr}
+  .adm-toolbar{flex-direction:column;align-items:flex-start}
+}

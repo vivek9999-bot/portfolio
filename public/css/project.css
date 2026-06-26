@@ -1,0 +1,271 @@
+/* =====================================================
+   projects.css — Vivek Kumar Portfolio | Projects Page
+   Place in: public/css/projects.css
+   ===================================================== */
+
+.pj-wrap {
+    background: #080808;
+    min-height: 100vh;
+    color: #e8e0cc;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ─── HEADER ─── */
+.pj-header {
+    padding: 48px 48px 0;
+    border-bottom: 0.5px solid rgba(212,175,55,0.1);
+}
+
+.pj-header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.03em;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+.gold {
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ey {
+    font-size: 11px;
+    color: #d4af37;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.section {
+    padding: 48px 48px 64px;
+}
+
+/* ─── SECTION TITLE ─── */
+.pj-section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #e8e0cc;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 20px;
+}
+
+.pj-line {
+    display: inline-block;
+    width: 32px;
+    height: 2px;
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.pj-line-dim {
+    background: rgba(232,224,204,0.15);
+}
+
+/* ─── FEATURED GRID ─── */
+.feat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+/* ─── FEATURED CARD ─── */
+.feat-card {
+    background: #111;
+    border: 0.5px solid rgba(212,175,55,0.1);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.feat-card:hover {
+    border-color: rgba(212,175,55,0.32);
+    transform: translateY(-3px);
+}
+
+.feat-thumb {
+    height: 120px;
+    background: linear-gradient(135deg, #1a1200, #2a1e00);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.feat-emoji {
+    font-size: 44px;
+}
+
+.feat-badge {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    font-size: 10px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    color: #080808;
+    padding: 3px 10px;
+    border-radius: 4px;
+}
+
+.feat-body {
+    padding: 16px;
+}
+
+.feat-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.ftag {
+    font-size: 10px;
+    background: rgba(212,175,55,0.07);
+    border: 0.5px solid rgba(212,175,55,0.18);
+    color: #d4af37;
+    padding: 3px 9px;
+    border-radius: 4px;
+}
+
+.feat-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 7px;
+    transition: color 0.2s;
+}
+
+.feat-card:hover .feat-title { color: #d4af37; }
+
+.feat-desc {
+    font-size: 12px;
+    color: rgba(232,224,204,0.38);
+    line-height: 1.65;
+    margin-bottom: 14px;
+}
+
+.feat-links {
+    display: flex;
+    gap: 16px;
+    padding-top: 12px;
+    border-top: 0.5px solid rgba(212,175,55,0.07);
+}
+
+.flink-live {
+    font-size: 12px;
+    font-weight: 600;
+    color: #d4af37;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.flink-live:hover { opacity: 0.75; }
+
+.flink-gh {
+    font-size: 12px;
+    color: rgba(232,224,204,0.35);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.flink-gh:hover { color: #e8e0cc; }
+
+/* ─── OTHER PROJECTS GRID ─── */
+.other-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+/* ─── OTHER CARD ─── */
+.other-card {
+    background: #111;
+    border: 0.5px solid rgba(212,175,55,0.08);
+    border-radius: 12px;
+    padding: 18px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.other-card:hover {
+    border-color: rgba(212,175,55,0.25);
+    transform: translateY(-2px);
+}
+
+.other-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.other-emoji {
+    font-size: 28px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.other-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 5px;
+    transition: color 0.2s;
+}
+
+.other-card:hover .other-title { color: #d4af37; }
+
+.other-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.otag {
+    font-size: 10px;
+    background: rgba(255,255,255,0.03);
+    border: 0.5px solid rgba(212,175,55,0.1);
+    color: rgba(232,224,204,0.4);
+    padding: 2px 7px;
+    border-radius: 3px;
+}
+
+.other-desc {
+    font-size: 12px;
+    color: rgba(232,224,204,0.37);
+    line-height: 1.65;
+    margin-bottom: 14px;
+}
+
+.other-links {
+    display: flex;
+    gap: 14px;
+    padding-top: 10px;
+    border-top: 0.5px solid rgba(212,175,55,0.06);
+}
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 1024px) {
+    .feat-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+    .pj-header { padding: 32px 24px 0; }
+    .section { padding: 36px 24px 48px; }
+}
+
+@media (max-width: 640px) {
+    .pj-header { padding: 24px 18px 0; }
+    .pj-header h1 { font-size: 30px; }
+    .section { padding: 28px 18px 40px; }
+    .feat-grid { grid-template-columns: 1fr; }
+    .other-grid { grid-template-columns: 1fr; }
+}

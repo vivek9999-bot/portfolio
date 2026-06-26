@@ -1,0 +1,214 @@
+/* =====================================================
+   skills.css — Vivek Kumar Portfolio | Skills Page
+   Place in: public/css/skills.css
+   ===================================================== */
+
+/* ─── PAGE WRAPPER ─── */
+.sk-wrap {
+    background: #080808;
+    min-height: 100vh;
+    color: #e8e0cc;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ─── PAGE HEADER ─── */
+.sk-header {
+    padding: 48px 48px 0;
+    border-bottom: 0.5px solid rgba(212,175,55,0.1);
+    margin-bottom: 0;
+}
+
+.sk-header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.03em;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+/* ─── GOLD ─── */
+.gold {
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ─── SECTION LABEL ─── */
+.ey {
+    font-size: 11px;
+    color: #d4af37;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+/* ─── SECTION ─── */
+.section {
+    padding: 48px 48px 64px;
+}
+
+/* ─── SKILL GROUP ─── */
+.sk-group {
+    margin-bottom: 44px;
+}
+
+.sk-cat-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #e8e0cc;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 16px;
+}
+
+.sk-line {
+    display: inline-block;
+    width: 32px;
+    height: 2px;
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+/* ─── SKILL GRID ─── */
+.sk-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+/* ─── SKILL CARD ─── */
+.sk-card {
+    background: #111;
+    border: 0.5px solid rgba(212,175,55,0.1);
+    border-radius: 10px;
+    padding: 16px 18px;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.sk-card:hover {
+    border-color: rgba(212,175,55,0.3);
+    background: #141414;
+}
+
+.sk-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.sk-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sk-ic {
+    font-size: 20px;
+    line-height: 1;
+}
+
+.sk-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.sk-pct {
+    font-size: 18px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    flex-shrink: 0;
+}
+
+/* ─── PROGRESS BAR ─── */
+.sk-bar-bg {
+    height: 5px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+.sk-bar {
+    height: 100%;
+    width: 0%;
+    border-radius: 99px;
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    transition: width 1.1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ─── CURRENTLY LEARNING ─── */
+.learning-box {
+    margin-top: 40px;
+    background: rgba(212,175,55,0.03);
+    border: 0.5px solid rgba(212,175,55,0.18);
+    border-radius: 12px;
+    padding: 24px 28px;
+}
+
+.learning-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 16px;
+}
+
+.learning-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.lchip {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    background: rgba(255,255,255,0.02);
+    border: 0.5px solid rgba(212,175,55,0.12);
+    color: rgba(232,224,204,0.5);
+    padding: 7px 14px;
+    border-radius: 99px;
+    transition: border-color 0.2s, color 0.2s;
+    cursor: default;
+}
+
+.lchip:hover {
+    border-color: rgba(212,175,55,0.35);
+    color: #d4af37;
+}
+
+.ldot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: rgba(212,175,55,0.5);
+    flex-shrink: 0;
+}
+
+/* ═══════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════ */
+@media (max-width: 900px) {
+    .sk-header { padding: 32px 24px 0; }
+    .section { padding: 36px 24px 48px; }
+}
+
+@media (max-width: 640px) {
+    .sk-header { padding: 24px 18px 0; }
+    .sk-header h1 { font-size: 30px; }
+    .section { padding: 28px 18px 40px; }
+    .sk-grid { grid-template-columns: 1fr; }
+    .learning-box { padding: 18px; }
+}

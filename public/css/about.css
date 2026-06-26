@@ -1,0 +1,318 @@
+/* =====================================================
+   about.css — Vivek Kumar Portfolio | About Page
+   Place in: public/css/about.css
+   ===================================================== */
+
+/* ─── PAGE WRAPPER ─── */
+.ab-wrap {
+    background: #080808;
+    min-height: 100vh;
+    color: #e8e0cc;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ─── PAGE HEADER ─── */
+.ab-header {
+    padding: 48px 48px 0;
+    border-bottom: 0.5px solid rgba(212,175,55,0.1);
+    margin-bottom: 0;
+    background: #080808;
+}
+
+.ab-header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.03em;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+/* ─── GOLD UTILITY ─── */
+.gold {
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ─── SECTION LABEL ─── */
+.ey {
+    font-size: 11px;
+    color: #d4af37;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+/* ─── SECTION ─── */
+.section {
+    padding: 48px 48px 64px;
+}
+
+/* ─── ABOUT GRID: 300px sidebar + fluid right ─── */
+.about-grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+/* ─── PROFILE CARD (LEFT STICKY) ─── */
+.av-box {
+    background: #111;
+    border: 0.5px solid rgba(212,175,55,0.18);
+    border-radius: 14px;
+    padding: 24px;
+    text-align: center;
+    position: sticky;
+    top: 70px;
+}
+
+.av-big {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: rgba(212,175,55,0.08);
+    border: 2px solid rgba(212,175,55,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    font-size: 42px;
+    overflow: hidden;
+}
+
+.av-big img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.av-name {
+    font-size: 17px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.av-role2 {
+    font-size: 12px;
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 18px;
+}
+
+/* ─── INFO ROWS ─── */
+.irow {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 0.5px solid rgba(212,175,55,0.07);
+    font-size: 12px;
+    text-align: left;
+}
+
+.il { color: rgba(232,224,204,0.32); }
+.iv { color: #e8e0cc; font-weight: 500; }
+.iv-green { color: #22c55e !important; }
+.iv-gold { color: #d4af37 !important; }
+
+/* ─── DOWNLOAD BUTTON ─── */
+.dl-btn {
+    display: block;
+    margin-top: 16px;
+    text-align: center;
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    color: #080808;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    border: none;
+    width: 100%;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.dl-btn:hover { opacity: 0.88; color: #080808; }
+
+/* ─── BIO TEXT ─── */
+.bio {
+    font-size: 13px;
+    color: rgba(232,224,204,0.5);
+    line-height: 1.85;
+    margin-bottom: 20px;
+}
+
+/* ─── SECTION HEADING ─── */
+.sh {
+    font-size: 11px;
+    font-weight: 700;
+    color: #d4af37;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    margin-top: 24px;
+}
+
+/* ─── TECH CHIPS ─── */
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 4px;
+}
+
+.chip {
+    background: rgba(212,175,55,0.07);
+    border: 0.5px solid rgba(212,175,55,0.2);
+    color: #f5d76e;
+    font-size: 12px;
+    padding: 6px 14px;
+    border-radius: 5px;
+}
+
+/* ─── FACTS GRID ─── */
+.facts-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.fc {
+    background: #111;
+    border: 0.5px solid rgba(212,175,55,0.1);
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+}
+
+.fn {
+    font-size: 24px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.fl {
+    font-size: 11px;
+    color: rgba(232,224,204,0.32);
+    margin-top: 3px;
+}
+
+/* ─── WHAT I BRING GRID ─── */
+.bring-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.bring-card {
+    background: #111;
+    border: 0.5px solid rgba(212,175,55,0.1);
+    border-radius: 10px;
+    padding: 16px;
+    transition: border-color 0.2s;
+}
+
+.bring-card:hover { border-color: rgba(212,175,55,0.3); }
+
+.bring-ic {
+    font-size: 22px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.bring-t {
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.bring-d {
+    font-size: 11px;
+    color: rgba(232,224,204,0.4);
+    line-height: 1.55;
+}
+
+/* ─── CTA BUTTONS ─── */
+.ab-btns {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.btn-gold {
+    display: inline-block;
+    background: linear-gradient(90deg, #d4af37, #f5d76e);
+    color: #080808;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 11px 24px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.btn-gold:hover { opacity: 0.88; color: #080808; }
+
+.btn-out {
+    display: inline-block;
+    background: transparent;
+    color: #d4af37;
+    font-size: 13px;
+    padding: 11px 24px;
+    border-radius: 6px;
+    border: 0.5px solid rgba(212,175,55,0.35);
+    cursor: pointer;
+    text-decoration: none;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.btn-out:hover {
+    border-color: #d4af37;
+    background: rgba(212,175,55,0.06);
+    color: #f5d76e;
+}
+
+/* ═══════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════ */
+@media (max-width: 900px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .av-box {
+        position: static;
+        max-width: 360px;
+        margin: 0 auto;
+    }
+
+    .ab-header { padding: 32px 24px 0; }
+    .section { padding: 36px 24px 48px; }
+
+    .facts-grid { grid-template-columns: repeat(2, 1fr); }
+    .bring-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 560px) {
+    .ab-header { padding: 24px 18px 0; }
+    .ab-header h1 { font-size: 30px; }
+    .section { padding: 28px 18px 40px; }
+    .facts-grid { grid-template-columns: repeat(2, 1fr); }
+    .bring-grid { grid-template-columns: 1fr; }
+    .ab-btns { flex-direction: column; }
+}
